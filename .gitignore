@@ -24,3 +24,6 @@ build/
 
 # Local rebrand backups
 /backup_before_anvesar_rebrand/
+
+# Backup files
+*_backup*
