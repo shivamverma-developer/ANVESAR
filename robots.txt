@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://startgrow-learning.netlify.app/sitemap.xml
+Sitemap: https://anvesar.netlify.app/sitemap.xml
