@@ -1,0 +1,376 @@
+.tutorial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background: #0B1426;
+  border-bottom: 1px solid #263B5C;
+}
+
+.tutorial-header .logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.tutorial-header .logo span {
+  color: #20D8FF;
+}
+
+.back-link {
+  color: #20D8FF;
+  text-decoration: none;
+}
+
+.tutorial-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 850px);
+  justify-content: center;
+  gap: 40px;
+  max-width: 1250px;
+  margin: auto;
+  padding: 35px 25px;
+}
+
+.lesson-sidebar {
+  position: sticky;
+  top: 20px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lesson-sidebar h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.lesson-sidebar a {
+  padding: 11px 14px;
+  border-radius: 7px;
+  color: #b7c7bd;
+  text-decoration: none;
+}
+
+.lesson-sidebar a:hover,
+.lesson-sidebar a.active {
+  background: #102B50;
+  color: #20D8FF;
+}
+
+.lesson-content {
+  min-width: 0;
+  line-height: 1.8;
+}
+
+.lesson-content section {
+  padding-bottom: 45px;
+  scroll-margin-top: 25px;
+}
+
+.lesson-content h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  margin: 8px 0 18px;
+}
+
+.lesson-content h2 {
+  margin-top: 28px;
+}
+
+.lesson-label {
+  color: #20D8FF;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.lesson-content pre {
+  background: #050B18;
+  border: 1px solid #263B5C;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-x: auto;
+  color: #A7EFFF;
+}
+
+.lesson-content code {
+  font-family: Menlo, monospace;
+  font-size: 14px;
+}
+
+.copy-btn {
+  background: #145BFF;
+  color: white;
+  border: 0;
+  padding: 9px 17px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: #145BFF;
+}
+
+.lesson-navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+  border-top: 1px solid #263B5C;
+}
+
+.lesson-navigation a {
+  color: #20D8FF;
+  text-decoration: none;
+}
+
+@media (max-width: 750px) {
+  .tutorial-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .lesson-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lesson-sidebar h2 {
+    grid-column: 1 / -1;
+  }
+}
+
+#course-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#course-sidebar h3 {
+  font-size: 13px;
+  color: #20D8FF;
+  margin: 18px 0 7px;
+}
+
+.lesson-section {
+  margin-bottom: 30px;
+}
+
+.output-box {
+  background: #0B1426;
+  border: 1px solid #244A78;
+  border-radius: 9px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.output-box strong {
+  color: #20D8FF;
+}
+
+.output-box pre {
+  margin-bottom: 0;
+  white-space: pre-wrap;
+}
+
+.practice-section {
+  background: #0B1426;
+  border: 1px solid #263B5C;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 30px 0;
+}
+
+.practice-section li {
+  margin-bottom: 12px;
+}
+
+.lesson-navigation span {
+  color: #AEBBD0;
+}
+
+#course-sidebar a {
+  display: block;
+}
+
+/* Independent sidebar and lesson scrolling */
+
+.tutorial-layout {
+    height: calc(100vh - 65px);
+    box-sizing: border-box;
+    overflow: hidden;
+    align-items: stretch;
+    min-height: 0;
+}
+
+.lesson-sidebar {
+    position: relative;
+    top: auto;
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 8px;
+}
+
+.lesson-content {
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 15px;
+}
+
+#course-sidebar {
+    min-height: 0;
+}
+
+/* Lesson completion button */
+
+.lesson-completion {
+  margin: 4px 0 8px;
+}
+
+.complete-btn {
+  background: #20D8FF;
+  color: #FFFFFF;
+  border: 1px solid #20D8FF;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.complete-btn:hover:not(:disabled) {
+  background: #20D8FF;
+  transform: translateY(-1px);
+}
+
+.complete-btn:disabled,
+.complete-btn.is-complete {
+  background: transparent;
+  color: #20D8FF;
+  border-color: #244A78;
+  cursor: default;
+}
+
+.completion-message {
+  margin: 10px 0 0;
+  color: #f5a97f;
+  font-size: 14px;
+}
+
+/* Keyboard focus (accessibility) */
+
+.complete-btn:focus-visible,
+.copy-btn:focus-visible,
+.sidebar-toggle:focus-visible,
+#course-sidebar summary:focus-visible,
+#course-sidebar a:focus-visible {
+  outline: 2px solid #20D8FF;
+  outline-offset: 2px;
+}
+
+/* Collapsible chapters in the lesson sidebar */
+
+.chapter-group {
+  border-bottom: 1px solid #263B5C;
+  padding-bottom: 6px;
+}
+
+#course-sidebar summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 6px;
+  cursor: pointer;
+  list-style: none;
+  color: #20D8FF;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+#course-sidebar summary::-webkit-details-marker {
+  display: none;
+}
+
+#course-sidebar summary::after {
+  content: "▾";
+  color: #AEBBD0;
+  transition: transform 0.2s ease;
+}
+
+#course-sidebar details:not([open]) > summary::after {
+  transform: rotate(-90deg);
+}
+
+.chapter-title {
+  flex: 1;
+}
+
+.chapter-count {
+  color: #AEBBD0;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.sidebar-toggle {
+  display: none;
+}
+
+/* Mobile layout: lessons are hidden behind a toggle, the page scrolls normally */
+
+@media (max-width: 750px) {
+  .tutorial-layout {
+    display: block;
+    height: auto;
+    overflow: visible;
+    padding: 20px 18px;
+  }
+
+  .lesson-sidebar {
+    display: block;
+    position: static;
+    height: auto;
+    overflow: visible;
+    padding-right: 0;
+    margin-bottom: 25px;
+  }
+
+  .sidebar-toggle {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    background: #0B1426;
+    color: #20D8FF;
+    border: 1px solid #244A78;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  #course-sidebar {
+    display: none;
+    margin-top: 12px;
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+
+  .lesson-sidebar.open #course-sidebar {
+    display: flex;
+  }
+
+  .lesson-content {
+    height: auto;
+    overflow: visible;
+    padding-right: 0;
+  }
+}

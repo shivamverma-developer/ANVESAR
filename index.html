@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="LeiLT_2JmtyMJ0L3UOwS28U4oj6NF5Y2ZM1qTwC-Fs4" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANVESAR - Learn programming, build skills and grow your future.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ANVESAR — Learn. Build. Grow.">
+  <meta property="og:description" content="Learn programming, build skills and grow your future with ANVESAR.">
+  <meta name="twitter:card" content="summary">
+  <title>ANVESAR — Learn. Build. Grow.</title>
+  <link rel="stylesheet" href="css/style.css?v=20261210-1">
+  <link rel="icon" type="image/svg+xml" href="assets/anvesar-favicon.svg">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo brand-logo"><img src="assets/anvesar-horizontal.svg" alt="ANVESAR" /></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a href="#courses" class="nav-button">Start Learning <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="status-dot"></span>
+          YOUR JOURNEY STARTS HERE
+        </div>
+
+        <h1>Learn Skills.<br>Build Your <span>Future.</span></h1>
+
+        <p>
+          Explore programming, develop real-world skills and turn
+          your ideas into reality with ANVESAR.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#courses" class="primary-button">Explore Courses <span>→</span></a>
+          <a href="#about" class="secondary-button">Discover ANVESAR</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong id="stat-python-chapters">24</strong><span>Python Chapters</span></div>
+          <div><strong id="stat-python-lessons">144</strong><span>Python Lessons</span></div>
+          <div><strong>∞</strong><span>Possibilities</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="code-card">
+          <div class="code-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>your_future.py</span>
+          </div>
+          <div class="code-body">
+            <p><span class="code-purple">class</span> <span class="code-green">Future</span>:</p>
+            <p class="indent"><span class="code-purple">def</span> <span class="code-yellow">__init__</span>(self):</p>
+            <p class="indent2">self.skills = <span class="code-orange">"Learning"</span></p>
+            <p class="indent2">self.dreams = <span class="code-orange">"Building"</span></p>
+            <p class="indent"><span class="code-purple">def</span> <span class="code-yellow">grow</span>(self):</p>
+            <p class="indent2"><span class="code-purple">return</span> <span class="code-green">"Success"</span></p>
+            <br>
+            <p><span class="code-comment"># Your journey begins now.</span></p>
+            <p><span class="code-green">future</span> = Future()</p>
+            <p><span class="code-green">print</span>(future.grow())<span class="cursor"></span></p>
+          </div>
+          <div class="code-bottom"><span class="status-dot"></span> Ready to build your future</div>
+        </div>
+        <div class="floating-badge badge-top">✦ Learn by doing</div>
+        <div class="floating-badge badge-bottom">01 / ANVESAR</div>
+      </div>
+    </section>
+
+    <section class="dashboard section" id="dashboard">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+          <h2>Learning <span>Dashboard.</span></h2>
+          <p>Track your progress and keep moving forward.</p>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="dashboard-card">
+          <span>COMPLETED LESSONS</span>
+          <strong id="dashboard-completed">0</strong>
+        </article>
+        <article class="dashboard-card">
+          <span>TOTAL LESSONS</span>
+          <strong id="dashboard-total">144</strong>
+        </article>
+        <article class="dashboard-card">
+          <span>COURSE PROGRESS</span>
+          <strong id="dashboard-percentage">0%</strong>
+        </article>
+        <article class="dashboard-card">
+          <span>LESSONS REMAINING</span>
+          <strong id="dashboard-remaining">144</strong>
+        </article>
+        <article class="dashboard-card">
+          <span>CURRENT STREAK</span>
+          <strong id="dashboard-streak">0 Days</strong>
+        </article>
+        <article class="dashboard-card">
+          <span>BEST STREAK</span>
+          <strong id="dashboard-best-streak">0 Days</strong>
+        </article>
+      </div>
+
+      <div class="dashboard-progress">
+        <div class="dashboard-progress-track">
+          <div id="dashboard-progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="activity-calendar">
+        <div class="activity-heading">
+          <h3>Learning Activity</h3>
+          <span>Last 30 Days</span>
+        </div>
+        <div id="activity-calendar-grid"></div>
+      </div>
+    </section>
+
+    <section class="courses section" id="courses">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EXPLORE AND LEARN</span>
+          <h2>Choose Your <span>Path.</span></h2>
+          <p>Start with a skill. Build something extraordinary.</p>
+        </div>
+        <span class="course-count">01 COURSE AVAILABLE</span>
+      </div>
+
+      <div class="course-grid">
+        <article class="course-card python-card">
+          <div class="course-icon">Py</div>
+          <span class="course-level">BEGINNER TO ADVANCED</span>
+          <h3>Python Programming</h3>
+          <p>Learn Python from the fundamentals to advanced concepts with structured lessons and examples.</p>
+          <div class="course-meta">
+            <span id="card-python-chapters">24 Chapters</span>
+            <span id="card-python-lessons">144 Lessons</span>
+          </div>
+          <a href="pages/python.html" class="course-link">Explore Course <span>↗</span></a>
+        </article>
+
+        <article class="course-card coming-card">
+          <div class="coming-icon">⌘</div>
+          <span class="course-level">COMING SOON</span>
+          <h3>Web Development</h3>
+          <p>Learn how to build modern websites with HTML, CSS and JavaScript.</p>
+          <span class="coming-label">In Development</span>
+        </article>
+
+        <article class="course-card coming-card">
+          <div class="coming-icon">C++</div>
+          <span class="course-level">COMING SOON</span>
+          <h3>C++ Programming</h3>
+          <p>Explore programming fundamentals, logic and problem-solving with C++.</p>
+          <span class="coming-label">In Development</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE ANVESAR EXPERIENCE</span>
+          <h2>More Than Just <span>Lessons.</span></h2>
+          <p>A learning experience designed to help you keep growing.</p>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Structured Learning</h3>
+          <p>Organized chapters and lessons that take you from basics to advanced topics.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Learn at Your Pace</h3>
+          <p>Study whenever you want and move forward at your own speed.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Build Real Skills</h3>
+          <p>Understand concepts and develop the confidence to create your own projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <span class="eyebrow">A PLACE TO BEGIN</span>
+      <h2>Your Next Chapter<br>Starts <span>With You.</span></h2>
+      <p>ANVESAR is built for curious minds, future developers and people who never stop learning.</p>
+      <a href="#courses" class="primary-button">Start Growing <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="logo">ANVESAR</a>
+    <p>Learn. Build. Grow. © 2026 ANVESAR.</p>
+  </footer>
+
+  <script src="js/progress.js?v=20261207-1"></script>
+  <script src="js/main.js?v=20261207-1"></script>
+</body>
+</html>

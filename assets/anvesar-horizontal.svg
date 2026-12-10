@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">ANVESAR — Learn Build Grow</title>
+<defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AEBBD0"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#20D8FF"/><stop offset="1" stop-color="#145BFF"/>
+  </linearGradient>
+</defs>
+<g transform="translate(28 16) scale(.48)">
+  <path d="M132 362 248 116q8-17 17 0l116 246h-78l-50-111-51 111z" fill="url(#silver)"/>
+  <path d="M191 291h130l-17 43H171z" fill="#050B18"/>
+  <path d="M86 300c77-112 265-158 345-73-59-36-198-10-280 87-29 34-55 43-65 26-8-13-8-26 0-40z" fill="none" stroke="url(#blue)" stroke-width="17" stroke-linecap="round"/>
+  <path d="M411 211l9-19 9 19 19 9-19 9-9 19-9-19-19-9z" fill="#20D8FF"/>
+</g>
+<text x="280" y="148" fill="url(#silver)" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="700" letter-spacing="7">ANVESAR</text>
+<text x="290" y="218" fill="#B8C5D8" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="12">LEARN  •  BUILD  •  GROW</text>
+</svg>
