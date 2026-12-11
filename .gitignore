@@ -27,3 +27,6 @@ build/
 
 # Backup files
 *_backup*
+
+# Local development backups
+/backups/
