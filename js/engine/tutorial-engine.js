@@ -131,6 +131,12 @@ async function startTutorial() {
       </section>
     ` : ""}
 
+    <section class="practice-playground-section">
+      <h2>Try It Yourself</h2>
+      <p>Write Python code, run it, and check the output. You can edit or reset the starter code.</p>
+      <div class="lesson-practice-editor"></div>
+    </section>
+
     <nav class="lesson-navigation">
       ${previous
         ? `<a href="?lesson=${encodeURIComponent(previous.id)}">← Previous Lesson</a>`

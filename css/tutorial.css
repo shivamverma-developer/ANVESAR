@@ -495,3 +495,58 @@
   font-size: 0.88rem;
   line-height: 1.5;
 }
+
+/* Lesson practice playground */
+.practice-playground-section {
+  margin: 32px 0;
+  padding: 20px;
+  background: #0b1426;
+  border: 1px solid #263b5c;
+  border-radius: 12px;
+}
+
+.practice-playground-section h2 {
+  margin-top: 0;
+  color: #20d8ff;
+}
+
+.practice-playground-section > p {
+  color: #aebbd0;
+  line-height: 1.6;
+}
+
+.practice-playground-section .python-editor {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .practice-playground-section {
+    padding: 14px;
+  }
+
+  .python-editor-controls {
+    align-items: stretch;
+  }
+
+  .python-run-btn,
+  .python-reset-btn {
+    min-height: 42px;
+  }
+}
+
+/* Python editor usability improvements */
+.python-code-input {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.python-run-btn:focus-visible,
+.python-reset-btn:focus-visible {
+  outline: 2px solid #36c5d9;
+  outline-offset: 3px;
+}
+
+.python-output-text {
+  overflow-x: auto;
+}

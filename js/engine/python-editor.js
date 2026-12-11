@@ -12,7 +12,7 @@ function createWorker() {
   worker = new Worker(workerURL, { type: "module" });
   worker.onmessage = handleWorkerMessage;
   worker.onerror = event => {
-    finishRun("Worker error: " + event.message, true);
+    finishRun("Worker error: " + event.message, true, "Worker failed.");
   };
 
   return worker;
@@ -43,7 +43,7 @@ function appendOutput(container, text, kind = "") {
   output.appendChild(document.createTextNode("\n"));
 }
 
-function finishRun(message = "", isError = false) {
+function finishRun(message = "", isError = false, statusText = "") {
   clearTimeout(executionTimer);
   clearTimeout(bootTimer);
 
@@ -52,6 +52,9 @@ function finishRun(message = "", isError = false) {
   const { panel, button } = currentRun;
 
   if (message) appendOutput(panel, message, isError ? "python-error" : "");
+  if (statusText) {
+    panel.querySelector(".python-status").textContent = statusText;
+  }
 
   button.disabled = false;
   button.textContent = "Run Code";
@@ -87,7 +90,7 @@ function handleWorkerMessage(event) {
       if (!currentRun) return;
       worker.terminate();
       worker = null;
-      finishRun("Execution timed out. Infinite or very slow loops are stopped.", true);
+      finishRun("Execution timed out. Infinite or very slow loops are stopped.", true, "Execution timed out.");
     }, 10000);
     return;
   }
@@ -125,7 +128,9 @@ function createEditor(pre) {
 
   const heading = document.createElement("div");
   heading.className = "python-editor-heading";
-  heading.textContent = "Interactive Python Editor";
+  heading.textContent = pre.closest(".lesson-practice-editor")
+    ? "Python Practice Playground"
+    : "Interactive Python Editor";
 
   const textarea = document.createElement("textarea");
   textarea.className = "python-code-input";
@@ -159,6 +164,8 @@ function createEditor(pre) {
 
   const output = document.createElement("pre");
   output.className = "python-output-text";
+  output.setAttribute("aria-live", "polite");
+  output.setAttribute("aria-label", "Python execution output");
   output.textContent = "Click Run Code to execute your Python.";
 
   outputBox.append(outputHeading, output);
@@ -190,7 +197,7 @@ function createEditor(pre) {
       if (!currentRun || currentRun.id !== id) return;
       activeWorker.terminate();
       worker = null;
-      finishRun("Python runtime took too long to load. Check your internet and try again.", true);
+      finishRun("Python runtime took too long to load. Check your internet and try again.", true, "Runtime unavailable.");
     }, 60000);
 
     activeWorker.postMessage({
@@ -205,6 +212,19 @@ function initializeEditors() {
     if (pre.dataset.editorAdded) return;
     pre.dataset.editorAdded = "true";
     createEditor(pre);
+  });
+
+  document.querySelectorAll(".lesson-practice-editor").forEach(host => {
+    if (host.dataset.editorAdded) return;
+    host.dataset.editorAdded = "true";
+
+    const starter = document.createElement("pre");
+    const code = document.createElement("code");
+    code.textContent = '# Write your Python code below.\\nprint("Hello, ANVESAR!")';
+    starter.appendChild(code);
+    starter.hidden = true;
+    host.appendChild(starter);
+    createEditor(starter);
   });
 }
 
