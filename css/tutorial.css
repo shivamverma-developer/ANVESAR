@@ -374,3 +374,124 @@
     padding-right: 0;
   }
 }
+
+/* Interactive Python Editor */
+.python-editor {
+  margin: 18px 0 28px;
+  padding: 18px;
+  background: #0d1726;
+  border: 1px solid #263b52;
+  border-radius: 12px;
+}
+
+.python-editor-heading {
+  color: #e8f2ff;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.python-code-input {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  padding: 14px;
+  resize: vertical;
+  background: #080e19;
+  color: #d8eaff;
+  border: 1px solid #30465f;
+  border-radius: 8px;
+  font: 14px/1.6 monospace;
+  tab-size: 4;
+}
+
+.python-code-input:focus {
+  outline: 2px solid #36c5d9;
+  outline-offset: 2px;
+}
+
+.python-editor-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.python-run-btn,
+.python-reset-btn {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.python-run-btn {
+  background: #20b8a5;
+  color: #06131b;
+}
+
+.python-reset-btn {
+  background: #263b52;
+  color: #e8f2ff;
+}
+
+.python-run-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.python-status {
+  color: #9bb2c9;
+  font-size: 13px;
+}
+
+.python-output-box {
+  padding: 13px;
+  background: #080e19;
+  border: 1px solid #263b52;
+  border-radius: 8px;
+  color: #c5d8e9;
+}
+
+.python-output-box strong {
+  display: block;
+  margin-bottom: 9px;
+  color: #7ddfcf;
+}
+
+.python-output-text {
+  min-height: 38px;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #d8eaff;
+  font: 13px/1.6 monospace;
+}
+
+.python-error {
+  color: #ff8585;
+}
+
+@media (max-width: 600px) {
+  .python-editor {
+    padding: 12px;
+  }
+
+  .python-code-input {
+    min-height: 150px;
+    font-size: 13px;
+  }
+}
+
+
+.python-editor-note {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--accent, #38bdf8);
+  border-radius: 6px;
+  background: rgba(56, 189, 248, 0.08);
+  color: var(--text-muted, #aab6c5);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
